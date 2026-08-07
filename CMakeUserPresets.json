@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "default-windows",
+      "inherits": "windows-vs",
+      "environment": {
+        "VCPKG_ROOT": "C:\\dev\\vcpkg"
+      }
+    },
+    {
+      "name": "default-linux",
+      "inherits": "linux-ninja",
+      "environment": {
+        "VCPKG_ROOT": "$env{HOME}/vcpkg"
+      }
+    }
+  ]
+}

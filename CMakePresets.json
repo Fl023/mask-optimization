@@ -1,0 +1,23 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "base",
+      "hidden": true,
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake"
+      }
+    },
+    {
+      "name": "windows-vs",
+      "inherits": "base",
+      "generator": "Visual Studio 18 2026"
+    },
+    {
+      "name": "linux-ninja",
+      "inherits": "base",
+      "generator": "Ninja"
+    }
+  ]
+}

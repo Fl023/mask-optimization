@@ -1,0 +1,61 @@
+# Sources:
+#   1: Energy dependence of proximity parameters investigated by fitting before measurement tests; Aparshina et al. (1997)
+#   2: Calculation of the Absorbed Electron Energy 3D Distribution by the Monte Carlo Method, Presentation of the Proximity Function by Three Parameters α, β, η and Comparison with the Experiment; Svintsov et al (2022)
+
+# Substrate Material, Resists Material, Energy (keV), Resist Constant A, Beta (nm), Eta (unitless), source
+
+Si, PMMA, 11, 7.55,  900, 0.7, 1
+Si, PMMA, 15, 7.43, 1500, 0.7, 1
+Si, PMMA, 20, 7.55, 2200, 0.7, 1
+Si, PMMA, 25, 7.58, 3100, 0.7, 1
+Si, PMMA, 30, 7.55, 4000, 0.7, 1
+Si, PMMA, 35, 7.65, 5800, 0.7, 1
+
+SiO2, PMMA, 11, 7.55,  850, 0.5, 1
+SiO2, PMMA, 15, 7.43, 1300, 0.5, 1
+SiO2, PMMA, 20, 7.55, 2000, 0.5, 1
+SiO2, PMMA, 25, 7.58, 2800, 0.5, 1
+SiO2, PMMA, 30, 7.55, 3900, 0.5, 1
+SiO2, PMMA, 35, 7.65, 5200, 0.5, 1
+
+Mica, PMMA, 11, 7.55,  750, 0.5, 1
+Mica, PMMA, 15, 7.43, 1200, 0.5, 1
+Mica, PMMA, 20, 7.55, 2000, 0.5, 1
+Mica, PMMA, 25, 7.58, 2700, 0.5, 1
+Mica, PMMA, 30, 7.55, 3700, 0.5, 1
+Mica, PMMA, 35, 7.65, 4800, 0.5, 1
+
+Al2O3, PMMA, 15, 7.43, 1000, 0.8, 1
+Al2O3, PMMA, 25, 7.58, 2000, 0.8, 1
+Al2O3, PMMA, 35, 7.65, 3400, 0.8, 1
+
+ZrO2, PMMA, 15, 7.43, 800, 1.0, 1
+ZrO2, PMMA, 20, 7.55, 1300, 1.0, 1
+ZrO2, PMMA, 25, 7.58, 1800, 1.0, 1
+ZrO2, PMMA, 30, 7.55, 2400, 1.0, 1
+ZrO2, PMMA, 35, 7.65, 3200, 1.0, 1
+
+InAs, PMMA, 15, 7.43, 700, 1.4, 1
+InAs, PMMA, 20, 7.55, 1100, 1.4, 1
+InAs, PMMA, 25, 7.58, 1300, 1.4, 1
+InAs, PMMA, 30, 7.55, 1700, 1.4, 1
+InAs, PMMA, 35, 7.65, 2200, 1.4, 1
+InAs, PMMA, 39, 7.55, 2600, 1.4, 1
+
+GaAs, PMMA, 20, 7.55, 1200, 1.4, 1
+GaAs, PMMA, 25, 7.58, 1500, 1.4, 1
+GaAs, PMMA, 30, 7.55, 2000, 1.4, 1
+GaAs, PMMA, 35, 7.65, 2300, 1.4, 1
+GaAs, PMMA, 39, 7.55, 2600, 1.4, 1
+
+Ge, PMMA, 15, 7.43, 800, 1.1, 2
+Ge, PMMA, 20, 7.55, 1300, 1.1, 2
+Ge, PMMA, 25, 7.58, 1800, 1.1, 2
+Ge, PMMA, 30, 7.55, 2400, 1.1, 2
+Ge, PMMA, 35, 7.65, 3200, 1.1, 2
+
+C, PMMA, 15, 7.43, 800, 0.4, 2
+C, PMMA, 20, 7.55, 1300, 0.4, 2
+C, PMMA, 25, 7.58, 1800, 0.4, 2
+C, PMMA, 30, 7.55, 2400, 0.4, 2
+C, PMMA, 35, 7.65, 3200, 0.4, 2
